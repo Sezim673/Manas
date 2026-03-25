@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Манас - улуу кыргыз эпосунун башкы баатыры. Анын эрдиниктери, мүнөзү жана кыргыз эли үчүн мааниси жөнүндө билиңиз.">
+    <title>Манас - Эпос башкы баатыры</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Башкы</a></li>
+                <li class="dropdown">
+                    <a href="../index.html#heroes">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="../index.html#about">Эпос жөнүндө</a></li>
+                <li><a href="quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header страницы -->
+    <section class="hero-page">
+        <div class="hero-page-header">
+            <h1 class="hero-page-title">👑 Манас</h1>
+            <p class="hero-page-role">Башкы баатыр • Эл бириктирүүчү</p>
+        </div>
+        
+        <div class="hero-page-content">
+            <div class="hero-info-card">
+                <h2>Манас ким?</h2>
+                <p>Манас — кыргыз эпосунун борбордук баатыры, легендалуу баатыр жана кол башчы, кыргыз элинин улуттук биримдигинин жана көз карандысыздыгынын символуна айланган. Анын ысымы эр жүрөктүүлүктү, акылмандыкты жана мекендеги чексиз сүйүүнү туюнтат.</p>
+                <p>Эпоско ылайык, Манас Жети-Жергес жеринде кыргыз бийинин Жакыптын үй-бүлөсүндө төрөлгөн. Кичинесинен ал өзгөчө күчкө жана эр жүрөктүүлүккө эле ээ болгон. Жаш кезинде эле ал душмандардан мекенин коргоп, биринчи эрдиниктерин жасаган.</p>
+                <p>Манас — жөн гана жоокер эмес, акылмандагы башкаруучу, тарпырап кеткен кыргыз урууларын бир эл кылып бириктирген. Анын жетекчилиги астында кыргыздар баскынчылардан каршылык көрсөтүп, өз көз карандысыздыгын сактап калган.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Негизги эрдиниктери</h2>
+                <p>Эпос Манастын көптөгөн эрдиниктери жөнүндө баяндайт, ар биринде анын ыйман күчү, эрдик жана элине берилгендиги чагылдырылат:</p>
+                <p><strong>Улуу Кытай жортуугу.</strong> Эпостогу эң маанилүү окуялардын бири — Манастын бириккен аскеринин кытай баскынчыларына каршы улуу жортугу. Бул жортуу кыргыз элинин эркиндик үчүн күрөшүнүн символу болгон.</p>
+                <p><strong>Урууларды бириктирүү.</strong> Манас тарпырап кеткен кыргыз урууларын бириктирип, күчтүү союз түзгөн. Бул ийгилиги эң улуу ийгиликтердин бири деп эсептелет, анткени ал бирдиктүү кыргыз элин калыптандыруунун негизин түзгөн.</p>
+                <p><strong>Жөө жомоктуу жандыктар менен салгылашуу.</strong> Эпостун көптөгөн окуяларында Манас мификалык жандыктар жана жөө жомоктуу макулуктар менен салгылашат, алар жамандык күчтөрүн жана чаржайытты символдоштурат. Бул салгылашуулар аны жөн гана өз элин эмес, бүтүндөй дүйнөнү бузуучу күчтөрдөн коргоочу экенин көрсөтөт.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Мүнөзү жана сапаттары</h2>
+                <p>Манас — татаал жана көп кырдуу образ. Ал жөн гана дене күчүнө эле эмес, бай ички дүйнөгө да ээ:</p>
+                <div class="hero-traits">
+                    <div class="trait-item">
+                        <div class="trait-icon">💪</div>
+                        <div class="trait-name">Күч</div>
+                        <div class="trait-desc">Ыйман дене күчү</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🧠</div>
+                        <div class="trait-name">Акылмандык</div>
+                        <div class="trait-desc">Туура чечимдерди кабыл алуу жөндөмдүүлүгү</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">❤️</div>
+                        <div class="trait-name">Адилеттүүлүк</div>
+                        <div class="trait-desc">Өз элин камкордук кылуу</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🛡️</div>
+                        <div class="trait-name">Эр жүрөктүүлүк</div>
+                        <div class="trait-desc">Салгылашта коркпогондук</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🤝</div>
+                        <div class="trait-name">Берилгендик</div>
+                        <div class="trait-desc">Досторго жана одактагыларга ийгилик</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">👑</div>
+                        <div class="trait-name">Жетекчилик</div>
+                        <div class="trait-desc">Өзүнө ээрчитүү жөндөмдүүлүгү</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Аккула аты</h2>
+                <p>Манастын ажырагыс жолдошу — анын легендалуу Аккула аты. Бул күчтүү тулпар ыйман сапаттарга ээ — ал шамалдай тез, күчтүү жана ээсине берилген. Аккула Манасты эң коркунучтуу кырдаалдарда бир нече жолу куткарган.</p>
+                <p>Эпосто ат сыйкырдуу жандык катары сүрөттөлөт, адам тилин түшүнүүгө жана коркунучту алдын ала сезүүгө жөндөмдүү. Манас менен Аккуланын байланышы адам менен табияттын биримдигин символдоштурат, бул кыргыз дүйнө таанымынын маанилүү бөлүгү болуп саналат.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Каныкей жубайы</h2>
+                <p>Каныкей — Манастын акылман жана берилген жубайы. Ал эпосто маанилүү роль ойноп, кыргыз айымынын идеалын чагылдырат. Каныкейди пайгамбардык касиети бар жана бир нече жолу күйөөсүн коркунучтардан эскертет.</p>
+                <p>Манастын трагедиялуу өлүмүнөн кийин Каныкей алардын Семетей уулун куткарып, аны чоңотот, анткени ал атасынын ишин улантат. Анын акылмандыгы жана берилгендиги аны эпостун негизги каармандарынын биринин кылат.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Маданий мааниси</h2>
+                <p>Манастын образы кыргыз эли үчүн зор мааниге ээ. Ал улуттук биримдиктин, эрдиктин жана көз карандысыздык үчүн күрөштүн символу. Кыргызстанда Манастын ысымын көчөлөр, шаарлар, университеттер жана эле улуттук аэропорт алып жүрөт.</p>
+                <p>«Манастын жети осуяты» — бүгүнкү күнгө чейин актуалдуу болгон адеп-ахлактык эрежелеринин жыйындысы: элдин биримдиги, адилеттүүлүк, алсыздарга жардам, улууларды урматтоо, чынчылдык, бериктик жана мекенди коргоо.</p>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="../index.html#heroes" class="btn btn-primary">← Баатырларга кайтуу</a>
+                <a href="bakai.html" class="btn btn-outline" style="margin-left: 15px;">Кийинки баатыр: Бакай →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>МАНАС</h3>
+                <p>Кыргыз элинин улуу эпосу — көптөгөн муундардын турмушу, тарыхы жана акылмандыгынын энциклопедиясы.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Баатырлар</h4>
+                <ul>
+                    <li><a href="manas.html">Манас</a></li>
+                    <li><a href="bakai.html">Бакай</a></li>
+                    <li><a href="almambet.html">Алмамбет</a></li>
+                    <li><a href="chubak.html">Чубак</a></li>
+                    <li><a href="syrgak.html">Сыргак</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="../index.html">Башкы</a></li>
+                    <li><a href="../index.html#about">Эпос жөнүндө</a></li>
+                    <li><a href="../index.html#heroes">Баатырлар</a></li>
+                    <li><a href="quiz.html">Викторина</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Манас Эпосу. Кыргыз маданиятына сүйүү менен түзүлгөн 🇰🇬</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

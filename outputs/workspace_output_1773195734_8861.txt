@@ -1,0 +1,10 @@
+## Manas Epic Website Translation Tasks
+
+- [x] Translate index.html to Kyrgyz
+- [x] Translate manas.html to Kyrgyz
+- [x] Translate bakai.html to Kyrgyz
+- [x] Translate almambet.html to Kyrgyz
+- [x] Translate chubak.html to Kyrgyz
+- [x] Translate syrgak.html to Kyrgyz
+- [x] Translate quiz.html to Kyrgyz
+- [x] Verify all translations complete

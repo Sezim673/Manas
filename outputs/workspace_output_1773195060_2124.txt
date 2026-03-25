@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Бакай - мудрый советник Манаса, обладающий даром предвидения. Узнайте о его роли в эпосе.">
+    <title>Бакай - Мудрый советник Манаса</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧙</text></svg>">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Главная</a></li>
+                <li class="dropdown">
+                    <a href="../index.html#heroes">Герои ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="../index.html#about">О эпосе</a></li>
+                <li><a href="quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header страницы -->
+    <section class="hero-page">
+        <div class="hero-page-header">
+            <h1 class="hero-page-title">🧙 Бакай</h1>
+            <p class="hero-page-role">Мудрый советник • Прорицатель</p>
+        </div>
+        
+        <div class="hero-page-content">
+            <div class="hero-info-card">
+                <h2>Кто такой Бакай?</h2>
+                <p>Бакай — один из ключевых персонажей эпоса «Манас», ближайший друг и мудрый советник главного героя. Он обладает необыкновенным даром предвидения и глубоким пониманием жизни, что делает его незаменимым спутником Манаса во всех его деяниях.</p>
+                <p>Бакай происходит из знатного рода и с юных лет проявил незаурядные способности. Его мудрость и прозорливость снискали ему уважение среди всех кыргызских племён. Даже Манас, обладающий невероятной силой и властью, всегда прислушивается к советам Бакая.</p>
+                <p>Имя «Бакай» переводится как «судьба» или «рок», что символизирует его способность видеть предначертанное и направлять людей согласно их судьбе.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Дар предвидения</h2>
+                <p>Бакай наделён особым даром — способностью видеть будущее. Эта способность проявляется в различных формах: prophetic сны, видения, интуитивное понимание хода событий. Его предсказания всегда сбываются, и поэтому к его словам относятся с особым вниманием.</p>
+                <p>Многие критические решения в эпосе принимаются именно благодаря предвидению Бакая. Он предупреждает Манаса об опасностях, предсказывает исход битв, советует, когда следует действовать, а когда лучше подождать.</p>
+                <p>При этом Бакай никогда не злоупотребляет своим даром. Он понимает, что судьба — это сложная ткань, и не всякое знание следует раскрывать. Его мудрость заключается и в том, чтобы говорить правду вовремя и в нужной форме.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Роль в эпосе</h2>
+                <p>Бакай играет одну из центральных ролей в развитии сюжета эпоса. Его функции многогранны:</p>
+                <p><strong>Советник.</strong> К мнению Бакая прислушиваются не только Манас, но и другие герои. Он помогает разрешать споры, находить выход из сложных ситуаций и принимать взвешенные решения.</p>
+                <p><strong>Дипломат.</strong> Бакай часто выступает послом и переговорщиком. Его мудрость и красноречие помогают заключать союзы и предотвращать конфликты. Именно он убедил Алмамбета присоединиться к Манасу.</p>
+                <p><strong>Хранитель традиций.</strong> Бакай глубоко знает историю и традиции своего народа. Он хранит память о предках и передаёт знания следующим поколениям, что делает его живым связующим звеном между прошлым и будущим.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Характер и качества</h2>
+                <p>Бакай — воплощение мудрости и рассудительности. Его образ демонстрирует, что настоящая сила не только в мышцах, но и в разуме:</p>
+                <div class="hero-traits">
+                    <div class="trait-item">
+                        <div class="trait-icon">🔮</div>
+                        <div class="trait-name">Ясновидение</div>
+                        <div class="trait-desc">Способность видеть будущее</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">📚</div>
+                        <div class="trait-name">Мудрость</div>
+                        <div class="trait-desc">Глубокое понимание жизни</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">⚖️</div>
+                        <div class="trait-name">Справедливость</div>
+                        <div class="trait-desc">Объективность в суждениях</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🗣️</div>
+                        <div class="trait-name">Красноречие</div>
+                        <div class="trait-desc">Убедительность в речах</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🤝</div>
+                        <div class="trait-name">Верность</div>
+                        <div class="trait-desc">Преданность другу</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🧘</div>
+                        <div class="trait-name">Спокойствие</div>
+                        <div class="trait-desc">Уравновешенность духа</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Отношения с Манасом</h2>
+                <p>Дружба между Манасом и Бакаем — одна из центральных тем эпоса. Эти два героя идеально дополняют друг друга: Манас — человек действия, богатырь с необузданной энергией, а Бакай — человек мысли, умеряющий пыл своего друга мудрыми советами.</p>
+                <p>Манас полностью доверяет Бакаю и всегда советуется с ним перед важными решениями. Бакай же предан Манасу не из страха или выгоды, а из искренней любви и уважения к его качествам лидера и защитника народа.</p>
+                <p>Их дружба служит примером идеальных отношений между лидером и его ближайшим советником, основанных на взаимном уважении и доверии.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Ключевые моменты</h2>
+                <p>Бакай участвует практически во всех важных событиях эпоса. Вот некоторые из наиболее значимых:</p>
+                <p><strong>Привлечение Алмамбета.</strong> Именно Бакай сыграл ключевую роль в том, чтобы убедить китайского богатыря Алмамбета присоединиться к Манасу. Его дипломатический талант и мудрость помогли преодолеть первоначальное недоверие.</p>
+                <p><strong>Великий поход.</strong> Во время похода на Китай Бакай был одним из главных стратегов. Его советы помогали войску избегать ловушек и побеждать врага.</p>
+                <p><strong>После гибели Манаса.</strong> Бакай продолжает играть важную роль и после трагической гибели Манаса. Он помогает Каныкей и воспитывает Семетея, передавая ему мудрость и знания о его отце.</p>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="../index.html#heroes" class="btn btn-primary">← Вернуться к героям</a>
+                <a href="almambet.html" class="btn btn-outline" style="margin-left: 15px;">Следующий герой: Алмамбет →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>МАНАС</h3>
+                <p>Величайший эпос кыргызского народа — энциклопедия жизни, истории и мудрости многих поколений.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Герои</h4>
+                <ul>
+                    <li><a href="manas.html">Манас</a></li>
+                    <li><a href="bakai.html">Бакай</a></li>
+                    <li><a href="almambet.html">Алмамбет</a></li>
+                    <li><a href="chubak.html">Чубак</a></li>
+                    <li><a href="syrgak.html">Сыргак</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="../index.html#about">О эпосе</a></li>
+                    <li><a href="../index.html#heroes">Герои</a></li>
+                    <li><a href="quiz.html">Викторина</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Эпос Манас. Создано с любовью к кыргызской культуре 🇰🇬</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

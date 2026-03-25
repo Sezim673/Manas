@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Манас - улуу кыргыз эпосунун башкы баатыры. Анын эрдиниктери, мүнөзү жана кыргыз эли үчүн мааниси жөнүндө билиңиз.">
+    <title>Манас - Эпос башкы баатыры</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-page {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Manas_monument_in_Bishkek.jpg/1280px-Manas_monument_in_Bishkek.jpg') center/cover;
+            opacity: 0.15;
+        }
+        
+        .hero-page h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-page .subtitle {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content-section {
+            padding: 80px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1a1a2e;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #e94560, #0f3460);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .photo-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .photo-card-content {
+            padding: 20px;
+        }
+
+        .photo-card h3 {
+            color: #0f3460;
+            margin-bottom: 10px;
+        }
+
+        .photo-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .info-card h2 {
+            color: #0f3460;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-card p {
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .traits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .trait-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .trait-box:hover {
+            transform: scale(1.05);
+        }
+
+        .trait-box .icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .trait-box h4 {
+            color: #0f3460;
+            margin-bottom: 5px;
+        }
+
+        .trait-box p {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto 60px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, #e94560, #0f3460);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: flex-end;
+            padding: 20px 0;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            justify-content: flex-start;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: 55%;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 55%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            width: 45%;
+        }
+
+        .timeline-content h3 {
+            color: #e94560;
+            margin-bottom: 10px;
+        }
+
+        .timeline-content p {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 20px;
+            background: #e94560;
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 0 0 4px #e94560;
+        }
+
+        .stats-section {
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+            padding: 60px 20px;
+            margin: 60px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .stat-box {
+            text-align: center;
+            color: white;
+        }
+
+        .stat-box .number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #e94560;
+            display: block;
+        }
+
+        .stat-box .label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .quote-section {
+            background: #f8f9fa;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .quote-text {
+            font-size: 1.8rem;
+            font-style: italic;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto 20px;
+            line-height: 1.6;
+        }
+
+        .quote-author {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-page h1 {
+                font-size: 2.5rem;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(odd),
+            .timeline-item:nth-child(even) {
+                justify-content: flex-start;
+            }
+
+            .timeline-item:nth-child(even) .timeline-content,
+            .timeline-item:nth-child(odd) .timeline-content {
+                margin-left: 60px;
+                margin-right: 0;
+                text-align: left;
+                width: auto;
+            }
+
+            .timeline-dot {
+                left: 20px;
+            }
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Башкы</a></li>
+                <li class="dropdown">
+                    <a href="#">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="episodes.html">Эпизод</a></li>
+                <li><a href="women.html">Кыздар</a></li>
+                <li><a href="manaschi.html">Манасчылар</a></li>
+                <li><a href="variants.html">Вариантар</a></li>
+                <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                <li><a href="quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header страницы -->
+    <section class="hero-page">
+        <div>
+            <h1>👑 Манас</h1>
+            <p class="subtitle">Башкы баатыр • Эл бириктирүүчү • Улуу жол башчы</p>
+        </div>
+    </section>
+
+    <!-- Фотогалерея -->
+    <section class="content-section">
+        <h2 class="section-title">Манастын сүрөттөрү</h2>
+        <div class="photo-gallery">
+            <div class="photo-card">
+                 <img src="images/images_21.jpeg" 
+                    alt="images" 
+                   style="width: 350px; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); display: block; margin: 20px auto;">
+                <div class="photo-card-content">
+                    <h3>Манас эстелиги</h3>
+                    <p>Бишкек шаарындагы Манас баатырга тургузулган улуу эстелик. Кыргызстандын символу.</p>
+                </div>
+            </div>
+            <div class="photo-card">
+                 <img src="images/images_19.jpeg" 
+                    alt="images" 
+                   style="width: 350px; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); display: block; margin: 20px auto;">
+                <div class="photo-card-content">
+                    <h3>Манас Ордо комплексти</h3>
+                    <p>Талас облусундагы Манастын мүрзөсү деп эсептелген жай. ыйык зыярат жери.</p>
+                </div>
+            </div>
+            <div class="photo-card">
+                 <img src="images/images_20.jpeg" 
+                    alt="images" 
+                   style="width: 350px; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); display: block; margin: 20px auto;">
+                    <h3>Оштогу Манас эстелиги</h3>
+                    <p>Ош шаарындагы Манас баатырга коюлган эстелик. Түштүк Кыргызстандын сыймыгы.</p>
+                </div>
+            </div>
+            <div class="photo-card">
+                </div>
+            </div>
+            <div class="photo-card">
+                 <img src="images/images_22.jpeg" 
+                    alt="images" 
+                   style="width: 350px; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); display: block; margin: 20px auto;">
+                <div class="photo-card-content">
+                    <h3>Ала-Тоо мекени</h3>
+                    <p>Манас баатыр жашаган жана коргогон Кыргыз жеринин кооз пейзаждары.</p>
+                </div>
+            </div>
+            <div class="photo-card">
+                <img src="images/images_23.jpeg" 
+                    alt="images" 
+                   style="width: 350px; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); display: block; margin: 20px auto;">
+                <div class="photo-card-content">
+                    <h3>Кыргыз маданияты</h3>
+                    <p>Манас эпосу кыргыз элинин руханий маданиятынын негизи.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Информация о Манасе -->
+    <section class="content-section">
+        <h2 class="section-title">Манас ким?</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>👑 Баатыр жөнүндө</h2>
+                <p>Манас — кыргыз эпосунун борбордук баатыры, легендалуу жоокер жана кол башчы, кыргыз элинин улуулук биримдигинин жана көз карандысыздыгынын символуна айланган. Анын ысымы эр жүрөктүүлүктү, акылмандыкты жана мекендин чексиз сүйүүсүн туяктат.</p>
+                <p>Эпоско ылайык, Манас Жети-Жергес жеринде кыргыз бийлигинин Жакыптын үй-бүлөсүндө төрөлгөн. Кичинесинен ал өзгөчө күчкө жана эр жүрөктүүлүккө ээ болгон. Жаш кезинде эле ал душмандардан мекенин коргоп, биринчи эрдиниктерин жасаган.</p>
+                <p>Манас — жөн гана жоокер эмес, акылмандыгы бар башкаруучу, тарпырап кеткен кыргыз урууларын бир эл кылып бириктирген. Анын жетекчилиги астында кыргыздар баскынчылардан каршылык көрсөтүп, өз көз карандысыздыгын сактап калган.</p>
+            </div>
+            <div class="info-card">
+                <h2>⚔️ Эрдиниктери</h2>
+                <p><strong>Улуу Кытай жортуугу.</strong> Эпостогу эң маанилүү окуялардын бири — Манастын бириккен аскеринин кытай баскынчыларына каршы улуу жортуугу. Бул жортуу кыргыз элинин эркиндик үчүн күрөшүнүн символу болгон.</p>
+                <p><strong>Урууларды бириктирүү.</strong> Манас тарпырап кеткен кыргыз урууларын бириктирип, күчтүү союз түзгөн. Бул илигили эң улуу ийгиликтердин бири деп эсептелет, анткени ал бирдиктүү кыргыз элин калыптандыруунун негизин түзгөн.</p>
+                <p><strong>Жөө жомоктуу жандыктар менен салгылашуу.</strong> Эпостун көптөгөн окуяларында Манас мификалык жандыктар жана жөө жомоктуу макулуктар менен салгылашат, алар жамандык күчтөрдүн жана чаржайытты символдоштурат.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Мүнөзү жана сапаттары</h2>
+        <div class="traits-grid">
+            <div class="trait-box">
+                <div class="icon">💪</div>
+                <h4>Күч</h4>
+                <p>Ыйман дане күчү</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🧠</div>
+                <h4>Акылмандык</h4>
+                <p>Туура чечимдерди кабыл алуу жөндөмдүүлүгү</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">❤️</div>
+                <h4>Адилеттүүлүк</h4>
+                <p>Өз элинин камкордук кылуу</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🛡️</div>
+                <h4>Эр жүрөктүүлүк</h4>
+                <p>Салгылашта коркпогондук</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🤝</div>
+                <h4>Берилгендик</h4>
+                <p>Досторго жана одактагыларга ийгилик</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">👑</div>
+                <h4>Жетекчилик</h4>
+                <p>Өзүнө ээрчүүчү жөндөмдүүлүгү</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="number">500+</span>
+                <span class="label">Эпизоддор</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">40+</span>
+                <span class="label">Негизги каармандар</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">1000+</span>
+                <span class="label">Жылдык тарых</span>
+            </div>
+            <div class="stat-box">
+                <span class="number">UNESCO</span>
+                <span class="label">Буюк мурастар тизмеси</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цитата -->
+    <section class="quote-section">
+        <p class="quote-text">«Манас — кыргыз элинин руханий дүйнөсүнүн энциклопедиясы, анын тарыхы, маданияты жана турмуш-тиричилиги жөнүндө баары айтылган.»</p>
+        <p class="quote-author">— Кыргыз эл оозеки чыгармачылыгы жөнүндө</p>
+    </section>
+
+    <!-- Биографиялык маалымат -->
+    <section class="content-section">
+        <h2 class="section-title">Манастын өмүр баяны</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>👨‍👩‍👧‍👦 Төрөлүшү жана балалыгы</h2>
+                <p>Манас Жакып бай уулу болуп Жети-Жергес жеринде төрөлгөн. Анын төрөлүшү элге чоң кубаныч алып келген, анткени Жакып карыяга чейин перзент көрө элек болчу.</p>
+                <p>Бала кезинен Манас өзгөчө күчкө жана дарыгерлигине ээ болгон. Ал эле жашоодо эле өзүн эрдик жана акылмандык менен көрсөткөн. Анын төрөлүшү менен кошо көптөгөн белгилер жана кудайгерлик белгилер болгон.</p>
+                <p>Манастын балалыгы элди коргоо жана биринчи эрдиктери менен толгон. Ал жашоодо эле кыргыз элине коркунуч туудурган душмандар менен салгылашып, элин коргой баштаган.</p>
+            </div>
+            <div class="info-card">
+                <h2>🐴 Аккула аты</h2>
+                <p>Манастын ажырагыс жолдошу — анын легендалуу Аккула аты. Бул күчтүү тулпар ыйман сапаттарга ээ — ал шамалдай тез, күчтүү жана ээсине берилген. Аккула Манасты эң коркунучтуу кырдоолордо бир нече жолу куткарган.</p>
+                <p>Эпосто ат сыйкырдуу жандык катары сүрөттөлөт, адам тилин түшүнүүгө жана коркунучту алдын ала сезүүгө жөндөмдүү. Манас менен Аккуланын байланышы адам менен табияттын биримдигинин символдоштурат.</p>
+            </div>
+            <div class="info-card">
+                <h2>💕 Каныкей жубайы</h2>
+                <p>Каныкей — Манастын акылман жана берилген жубайы. Ал эпосто маанилүү роль ойноп, кыргыз айымынын идеалын чагылдырат. Каныкейди пайгамбардык касиети бар жана бир нече жолу күйөөсүн коркунучтардан эскертет.</p>
+                <p>Манастын трагедиялуу өлүмүнөн кийин Каныкей алардын Семетей уулун куткарып, аны чоңотот, анткени ал атасынын ишин уланта турган. Анын акылмандыгы жана берилгендиги аны эпостун негизги каармандарынын биринин кылат.</p>
+            </div>
+            <div class="info-card">
+                <h2>⚔️ Чоң казат</h2>
+                <p>Чоң казат — Манас эпосундагы эң маанилүү окуялардын бири. Бул Манастын жоокерлеринин кытайларга каршы улуу жортуугу. Жортууга кыргыз элинин эң мыкты баатырлары катышкан: Бакай, Алмамбет, Чубак, Сыргак жана башкалар.</p>
+                <p>Чоң казатта Манас көптөгөн эрдиктерди көрсөткөн, бирок жортуктун аягында ал чыгыштай өлтүрүлгөн. Бул эпостун эң трагедиялуу моменттеринин бири. Чоң казат кыргыз элинин эркиндик үчүн күрөшүнүн символу болуп калган.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Манастын жети осуяты -->
+    <section class="content-section">
+        <h2 class="section-title">Манастын жети осуяты</h2>
+        <div class="info-card" style="max-width: 900px; margin: 0 auto;">
+            <p style="font-size: 1.1rem; line-height: 2;">«Манастын жети осуяты» — бүгүнкү күнгө чейин актуалдуу болгон адеп-ахлактык эрежелеринин жыйындысы. Бул осуяттар кыргыз элинин руханий баалуулуктарынын негизин түзөт:</p>
+            <ol style="padding-left: 20px; line-height: 2.2; color: #444;">
+                <li><strong>Элдин биримдиги</strong> — кыргыз эли биримдикте болушу керек, бөлүнбөө керек</li>
+                <li><strong>Адилеттүүлүк</strong> — ар бир иште адилеттүү болуу керек</li>
+                <li><strong>Алсыздарга жардам</strong> — алсыздарга, жардамсыздарга жардам берүү</li>
+                <li><strong>Улууларды урматтоо</strong> — карыяларды, улууларды урматтоо</li>
+                <li><strong>Чынчылдык</strong> — чынчыл жана ишенимдүү болуу</li>
+                <li><strong>Бериктик</strong> — досторго берилген болуу</li>
+                <li><strong>Мекенди коргоо</strong> — мекенди жанкечтик менен коргоо</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Маданий мааниси -->
+    <section class="content-section">
+        <h2 class="section-title">Маданий мааниси</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>🏛️ Улуттук символ</h2>
+                <p>Манастын образы кыргыз эли үчүн зор мааниге ээ. Ал улуттук биримдиктин, эрдиктин жана көз карандысыздык үчүн күрөштүн символу. Кыргызстанда Манастын ысымын көчөлөр, шаарлар, университеттер жана эле улуулук аэропорт алып жүрөт.</p>
+                <p>Манас кыргыз элинин улуттук сыймыгы жана иденттүүлүгүнүн маанилүү бөлүгү болуп саналат. Анын образы кыргыз элинин тарыхый эскерүүсүнүн жана маданий мурастарынын борборунда турат.</p>
+            </div>
+            <div class="info-card">
+                <h2>📚 Билим берүүдө</h2>
+                <p>Манас эпосу кыргыз мектептеринин окуу программасына кирет. Окуучулар эпосту изилдөө аркылуу элинин тарыхын, маданиятын жана адеп-ахлактык баалуулуктарын үйрөнүшөт. Эпос кыргыз тилин жана адабиятын окутууда маанилүү роль ойнойт.</p>
+                <p>Кыргызстандын жогорку окуу жайларында Манас таануу адистиги бар, анда эпосту илимий изилдөө жана популярдуулоо боюнча адистер даярдалат.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тапшырма -->
+    <section class="content-section" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 40px; border-radius: 20px; margin: 40px 20px;">
+        <h2 style="color: #0f3460; margin-bottom: 20px;">📝 Тапшырма</h2>
+        <p style="color: #444; line-height: 1.8;">Манас баатыр жөнүндө көбүрөөк билүү үчүн:</p>
+        <ol style="padding-left: 20px; line-height: 2; color: #444;">
+            <li>Манастын кайсы сапаттары сага жакат?</li>
+            <li>Манастын жети осуяттарынан кайсыны сен турмушта колдоносуң?</li>
+            <li>Манас баатырдын эрдиниктеринин ичинен кайсыны билесиң?</li>
+            <li>Манас ким үчүн маанилүү жана эмне үчүн?</li>
+        </ol>
+    </section>
+
+    <!-- Навигация -->
+    <div style="text-align: center; margin: 40px 0;">
+        <a href="../index.html" class="btn btn-primary">← Башкы бетке кайтуу</a>
+        <a href="bakai.html" class="btn btn-outline" style="margin-left: 15px;">Кийинки баатыр: Бакай →</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>МАНАС</h3>
+                <p>Кыргыз элинин улуу эпосу — көптөгөн муундардын турмушу, тарыхы жана акылмандыгынын энциклопедиясы.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Баатырлар</h4>
+                <ul>
+                    <li><a href="manas.html">Манас</a></li>
+                    <li><a href="bakai.html">Бакай</a></li>
+                    <li><a href="almambet.html">Алмамбет</a></li>
+                    <li><a href="chubak.html">Чубак</a></li>
+                    <li><a href="syrgak.html">Сыргак</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="../index.html">Башкы</a></li>
+                    <li><a href="episodes.html">Эпизод</a></li>
+                    <li><a href="women.html">Кыздар</a></li>
+                    <li><a href="manaschi.html">Манасчылар</a></li>
+                    <li><a href="variants.html">Вариантар</a></li>
+                    <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                    <li><a href="quiz.html">Викторина</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Манас Эпосу. Кыргыз маданиятына сүйүү менен түзүлгөн 🇰🇬</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

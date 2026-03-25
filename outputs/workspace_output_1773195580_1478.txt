@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Проверьте свои знания об Эпосе Манас! Пройдите интерактивную викторину и узнайте, насколько хорошо вы знаете величайший эпос кыргызского народа.">
+    <title>Викторина - Эпос Манас</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❓</text></svg>">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Главная</a></li>
+                <li class="dropdown">
+                    <a href="../index.html#heroes">Герои ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="../index.html#about">О эпосе</a></li>
+                <li><a href="quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header страницы -->
+    <section class="hero-page">
+        <div class="hero-page-header" style="padding: 80px 40px;">
+            <h1 class="hero-page-title" style="font-size: clamp(36px, 6vw, 60px);">❓ Викторина</h1>
+            <p class="hero-page-role">Проверьте свои знания об Эпосе Манас</p>
+        </div>
+        
+        <div class="hero-page-content">
+            <div class="quiz-container" id="quizContainer" style="padding: 50px; margin-top: -100px; position: relative; z-index: 10;">
+                <!-- Progress Bar -->
+                <div class="quiz-progress" id="progressBar">
+                    <div class="progress-dot active"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                    <div class="progress-dot"></div>
+                </div>
+                
+                <!-- Question Container -->
+                <div id="questionContainer">
+                    <!-- Вопросы будут загружены через JavaScript -->
+                </div>
+                
+                <!-- Buttons -->
+                <div class="quiz-buttons" id="quizButtons">
+                    <button class="btn btn-outline" id="prevBtn" onclick="prevQuestion()" style="visibility: hidden;">← Назад</button>
+                    <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()">Далее →</button>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="../index.html" class="btn btn-outline">← Вернуться на главную</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>МАНАС</h3>
+                <p>Величайший эпос кыргызского народа — энциклопедия жизни, истории и мудрости многих поколений.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Герои</h4>
+                <ul>
+                    <li><a href="manas.html">Манас</a></li>
+                    <li><a href="bakai.html">Бакай</a></li>
+                    <li><a href="almambet.html">Алмамбет</a></li>
+                    <li><a href="chubak.html">Чубак</a></li>
+                    <li><a href="syrgak.html">Сыргак</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="../index.html#about">О эпосе</a></li>
+                    <li><a href="../index.html#heroes">Герои</a></li>
+                    <li><a href="quiz.html">Викторина</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Эпос Манас. Создано с любовью к кыргызской культуре 🇰🇬</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

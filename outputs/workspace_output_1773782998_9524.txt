@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Манас эпосу - кыргыз элинин эң улуу мурасы. Баатырлар, тарых жана маданий маани жөнүндө билиңиз.">
+    <title>Манас эпосу - Кыргыз элинин жүрөгү</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Башкы</a></li>
+                <li class="dropdown">
+                    <a href="#heroes">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="pages/manas.html">Манас</a>
+                        <a href="pages/bakai.html">Бакай</a>
+                        <a href="pages/almambet.html">Алмамбет</a>
+                        <a href="pages/chubak.html">Чубак</a>
+                        <a href="pages/syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="#about">Эпос жөнүндө</a></li>
+                <li><a href="pages/quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero секциясы -->
+    <section class="hero">
+        <div class="hero-decoration"></div>
+        <div class="hero-content">
+            <span class="hero-badge">🏛️ ЮНЕСКОнун маданий мурасы</span>
+            <h1 class="hero-title">МАНАС</h1>
+            <p class="hero-subtitle">Кыргыз элинин улуу эпосу, Манас баатырдын жана анын нөкөрлөрүнүн эркиндик жана адилеттик үчүн күрөшүн баяндайт</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Кененирээк</a>
+                <a href="#heroes" class="btn btn-outline">Баатырлар менен таанышуу</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- "Эпос жөнүндө" секциясы -->
+    <section class="about-section" id="about">
+        <div class="section-header">
+            <span class="section-badge">Эпос жөнүндө</span>
+            <h2 class="section-title">Кыргыз маданиятынын казынасы</h2>
+            <p class="section-subtitle">«Манас» эпосу — жөн гана чыгарма эмес, бул кыргыз элинин жашоо-тиричилигинин, тарыхынын, салт-санаасынын жана даанышмандыгынын энциклопедиясы</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="about-icon">📜</div>
+                <h3>500 000+ сап</h3>
+                <p>«Манас» — дүйнөдөгү эң узун эпос. Толук варианты 500 миңден ашык ыр саптарын камтыйт, бул аны дүйнөлүк маданияттын уникалдуу кубулушуна айлантып турат.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">🎵</div>
+                <h3>Оозеки салт</h3>
+                <p>Эпос муундан муунга оозеки түрдө манасчылар аркылуу өткөн — мындай көркөм айтуучулар көп кылымдар бою эпосту жатка билип аткарып келишкен.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">🌍</div>
+                <h3>ЮНЕСКОнун мурасы</h3>
+                <p>2013-жылы «Манас» эпосу ЮНЕСКОнун адамзаттын материалдык эмес маданий мурасынын Тизмесине «Манас» дастанын айтуу өнөрү катары киргизилди.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">⚔️</div>
+                <h3>Үчилтик</h3>
+                <p>Эпос үч бөлүмдөн турат: «Манас», «Семетей» жана «Сейтек» — булар үч муундагы баатырлардын элинин көз карандысыздыгы үчүн күрөшүн баяндайт.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">📖</div>
+                <h3>Тарыхый жазма</h3>
+                <p>Эпосто чыныгы тарыхый окуялар, кыргыз элинин жашоо-тиричилиги, салт-санасы жана дүйнө таанымы көп кылымдар бою чагылдырылган.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">🎭</div>
+                <h3>Жашоочу салт</h3>
+                <p>Бүгүнкү күндө эпос жашоосун улантууда: манасчылардын конкурстары өткөрүлүп, спектаклдер коюлуп, мектептерде жана жогорку окуу жайларында окулуп жатат.</p>
+            </div>
+        </div>
+    </section>
+

@@ -1,0 +1,7 @@
+website/pages/manas.html:<html lang="ky">
+website/pages/quiz.html:<html lang="ky">
+website/pages/bakai.html:<html lang="ky">
+website/pages/chubak.html:<html lang="ky">
+website/pages/syrgak.html:<html lang="ky">
+website/pages/almambet.html:<html lang="ky">
+website/index.html:<html lang="ky">

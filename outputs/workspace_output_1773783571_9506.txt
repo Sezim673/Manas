@@ -1,0 +1,4 @@
+127.0.0.1 - - [17/Mar/2026 21:41:37] "GET /?password=7d2e2cd3-b1ee-4bae-9b1c-d0763a910fa8 HTTP/1.1" 200 -
+172.30.0.1 - - [17/Mar/2026 21:41:38] "GET /?hideControls=true&password=7d2e2cd3-b1ee-4bae-9b1c-d0763a910fa8 HTTP/1.1" 200 -
+172.30.0.1 - - [17/Mar/2026 21:41:39] "GET /css/style.css HTTP/1.1" 200 -
+172.30.0.1 - - [17/Mar/2026 21:41:40] "GET /js/main.js HTTP/1.1" 200 -

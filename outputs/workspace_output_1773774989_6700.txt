@@ -1,0 +1,12 @@
+total 152
+drwxr-xr-x 2 root root  4096 Mar 17 19:12 .
+drwxr-xr-x 6 root root  4096 Mar 10 23:18 ..
+-rw-r--r-- 1 root root 15155 Mar 11 02:14 almambet.html
+-rw-r--r-- 1 root root 14016 Mar 11 02:12 bakai.html
+-rw-r--r-- 1 root root 15466 Mar 11 02:16 chubak.html
+-rw-r--r-- 1 root root 16319 Mar 17 18:53 episodes.html
+-rw-r--r-- 1 root root 12890 Mar 11 02:10 manas.html
+-rw-r--r-- 1 root root 19746 Mar 17 19:12 manaschi.html
+-rw-r--r-- 1 root root  5829 Mar 11 02:20 quiz.html
+-rw-r--r-- 1 root root 16271 Mar 11 02:19 syrgak.html
+-rw-r--r-- 1 root root 17136 Mar 17 19:04 women.html

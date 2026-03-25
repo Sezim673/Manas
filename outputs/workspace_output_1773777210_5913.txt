@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Бакай - Манастын акылман кеңешчисси, келечекти көрүү касиетине ээ. Эпостогу анын ролу жөнүндө билиңиз.">
+    <title>Бакай - Манастын акылман кеңешчисси</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧙</text></svg>">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Башкы</a></li>
+                <li class="dropdown">
+                    <a href="../index.html#heroes">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="../index.html#about">Эпос жөнүндө</a></li>
+                <li><a href="quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header страницы -->
+    <section class="hero-page">
+        <div class="hero-page-header">
+            <h1 class="hero-page-title">🧙 Бакай</h1>
+            <p class="hero-page-role">Акылман кеңешчи • Пайгамбар</p>
+        </div>
+        
+        <div class="hero-page-content">
+            <div class="hero-info-card">
+                <h2>Бакай ким?</h2>
+                <p>Бакай — «Манас» эпосунун негизги каармандарынын бири, башкы баатырдын эң жакын досу жана акылман кеңешчисси. Ал келечекти көрүүгө өзгөчө касиетке жана турмушту терең түшүнүүгө ээ, бул аны Манастын бардык иш-аракеттеринде ажырагыс жолдош кылат.</p>
+                <p>Бакай кадимки уруудан чыккан жана жаш кезинен эле өзгөчө жөндөмдүүлүктөрүн көрсөткөн. Анын акылмандыгы жана көрөгөчтүгү кыргыз урууларынын арасында урмат-сыйга ээ болгон. Манас дагы, ыйман күчкө жана бийликке ээ болуп, дайыма Бакайдын кеңештерин угат.</p>
+                <p>«Бакай» ысымы «тагдыр» же «мөөнөт» дегенди түшүндүрөт, бул анын алдын ала көрө билүүсүн жана адамдарды алардын тагдырына ылайык багыттоо жөндөмдүүлүгүн символдоштурат.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Келечекти көрүү касиети</h2>
+                <p>Бакайдын өзгөчө касиети бар — келечекти көрүү жөндөмдүүлүгү. Бул жөндөмдүүлүк ар кандай формада көрүнөт: пайгамбардык түштөр, көрүнүштөр, окуялардын жүрүшүн интуитивдүү түшүнүү. Анын алдын ала айткандары дайыма ишке ашат, ошондуктан анын сөздөрүнө өзгөчө көңүл бурулат.</p>
+                <p>Эпостогу көптөгөн маанилүү чечимдер Бакайдын келечекти көрүүсү аркылуу кабыл алынат. Ал Манасты коркунучтардан эскертип, салгылаштын жыйынтыгын алдын ала айтып, качан аракет кылуу керек, качан күтүү жакшы экенин кеңеш берет.</p>
+                <p>Ошону менен катар Бакай эч качан өз касиетин жаман максатта колдонбойт. Ал тагдыр — татаал жип, жана ар кандай билимди ачып берүү туура эмес экенин түшүнөт. Анын акылмандыгы — убагында жана керектүү формада чындыкты айта билүүдө.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Эпостогу ролу</h2>
+                <p>Бакай эпостун сюжетинин өнүгүшүндө борбордук ролдордун бирин ойнойт. Анын функциялары көп кырдуу:</p>
+                <p><strong>Кеңешчи.</strong> Бакайдын пикирин Манас гана эмес, башка баатырлар да угат. Ал талаш-тартыштарды чечүүгө, оор кырдаалдардан чыгуу жолун табууга жана салмактуу чечимдерди кабыл алууга жардам берет.</p>
+                <p><strong>Дипломат.</strong> Бакай көп учурда элчи жана сүйлөшүү жүргүзүүчү катары чыгат. Анын акылмандыгы жана сөзмөрдүгү союздарды түзүүгө жана чыр-чатакты алдын алууга жардам берет. Тактап айтканда, Алмамбетти Манаска кошулууга ынандырган.</p>
+                <p><strong>Салтты сактоочу.</strong> Бакай өз элинин тарыхын жана салттарын терең билит. Ал ата-бабалар жөнүндө эстеликти сактап, билимдерди кийинки муундарга өткөзөт, бул аны жандуу байланыштыруучу шакекче кылат.</p>
+            </div>
+            
+            <div class="hero-info-card">
+                <h2>Мүнөзү жана сапаттары</h2>
+                <p>Бакай — акылмандыктын жана ой жүгүртүүнүн салттык образы. Анын образы чыныгы күч жөн гана булчуңдарда эмес, акылда экенин көрсөтөт:</p>
+                <div class="hero-traits">
+                    <div class="trait-item">
+                        <div class="trait-icon">🔮</div>
+                        <div class="trait-name">Көрөгөчтүк</div>
+                        <div class="trait-desc">Келечекти көрүү жөндөмдүүлүгү</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">📚</div>
+                        <div class="trait-name">Акылмандык</div>
+                        <div class="trait-desc">Турмушту терең түшүнүү</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">⚖️</div>
+                        <div class="trait-name">Адилеттүүлүк</div>
+                        <div class="trait-desc">Баалоодо обьективдүүлүк</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🗣️</div>
+                        <div class="trait-name">Сөзмөрдүк</div>
+                        <div class="trait-desc">Сөздө ишендирүү жөндөмдүүлүгү</div>
+                    </div>
+                    <div class="trait-item">
+                        <div class="trait-icon">🤝</div>
+                        <div class="trait-name">Ийгилик</div>
+                        <div class="trait-desc">Достукка берилгендик</div>

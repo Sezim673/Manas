@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Сыргак - Манастын жаш жоокери, келечектин баатыры.">
+    <title>Сыргак - Жаш баатыр</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-page {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1609766857326-18c40588c1b7?w=1600') center/cover;
+            opacity: 0.1;
+        }
+        
+        .hero-page h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-page .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content-section {
+            padding: 80px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1a1a2e;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #e94560, #0f3460);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        .photo-section {
+            margin-bottom: 60px;
+        }
+
+        .main-image {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .info-card h2 {
+            color: #0f3460;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-card p {
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .traits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .trait-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .trait-box:hover {
+            transform: scale(1.05);
+        }
+
+        .trait-box .icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .trait-box h4 {
+            color: #0f3460;
+            margin-bottom: 5px;
+        }
+
+        .trait-box p {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .quote-box {
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+            padding: 60px 40px;
+            border-radius: 20px;
+            margin: 60px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .quote-box p {
+            font-size: 1.5rem;
+            font-style: italic;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .quote-box .author {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .stats-section {
+            background: #f8f9fa;
+            padding: 60px 20px;
+            border-radius: 20px;
+            margin: 40px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item .number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #e94560;
+            display: block;
+        }
+
+        .stat-item .label {
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .hero-page h1 {
+                font-size: 2.5rem;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Башкы</a></li>
+                <li class="dropdown">
+                    <a href="#">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="episodes.html">Эпизод</a></li>
+                <li><a href="women.html">Кыздар</a></li>
+                <li><a href="manaschi.html">Манасчылар</a></li>
+                <li><a href="variants.html">Вариантар</a></li>
+                <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                <li><a href="quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header страницы -->
+    <section class="hero-page">
+        <div>
+            <h1>⭐ Сыргак</h1>
+            <p class="subtitle">Жаш баатыр • Манастын ишенимдүү жоокери</p>
+        </div>
+    </section>
+
+    <!-- Фото секциясы -->
+    <section class="content-section">
+        <div class="photo-section" style="text-align: center;">
+             <img src="images/images_16.jpeg" 
+                    alt="images" 
+                   style="width: 350px; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); display: block; margin: 20px auto;">
+            <p style="color: #666; margin-top: 15px;">Сыргак — жаш болсо да эрдиги менен айырмаланган баатыр</p>
+        </div>
+    </section>
+
+    <!-- Информация о Сыргаке -->
+    <section class="content-section">
+        <h2 class="section-title">Сыргак ким?</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>⭐ Баатыр жөнүндө</h2>
+                <p>Сыргак — «Манас» эпосунун негизги баатырларынын бири, Манастын эң жаш жоокерлеринин бирине карагандарынын бири, бирок эрдиги жана берилгендиги менен айырмаланган. Ал өзүнүн тез чечимдүүлүгү, эр жүрөктүүлүгү жана Манаска болгон берилгендиги менен белгилүү.</p>
+                <p>Сыргак кыргыз урууларынын бири болгон багыш уруусунан чыккан. Ал жаш болсо да, көптөгөн салгылаштарга катышып, өзүн эрдик көрсөткөн. Анын тез аракеттенүүсү жана коркпоосу аны жоокерлердин арасында белгилүү кылган.</p>
+                <p>Сыргак Манаска болгон берилгендиги менен айрыкча айырмаланган. Ал Манасты урматтап, анын буйруктарын так аткарып, ар дайым аны колдогон. Манас дагы Сыргакты баалап, аны ишенимдүү жоокер катары көргөн.</p>
+            </div>
+            <div class="info-card">
+                <h2>⚔️ Эрдиктери</h2>
+                <p>Сыргак жаш болсо да, көптөгөн эрдиктерди көрсөткөн. Ал көптөгөн салгылаштарда душмандарды жеңип, кыргыз элин коргогон. Анын тез чечимдүүлүгү жана эр жүрөктүүлүгү ага көптөгөн кырдоолордон чыгууга жардам берген.</p>
+                <p>Чоң казат учурунда Сыргак бир нече жолу Манасты коргоп, душмандардын алдын кескен. Анын эрдиги жана тез аракеттенүүсү кыргыз аскерлерине көптөгөн жагдайларда жеңиш алып келген.</p>
+                <p>Сыргак ошондой эле көптөгөн жеке салгылаштарда жеңишке ээ болгон. Анын күчү жана эрдиги аны жаш баатырлардын арасында эң мыктыларынын бирине айлантып, ал кыргыз элинин келечеги болгон.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Мүнөзү жана сапаттары</h2>
+        <div class="traits-grid">
+            <div class="trait-box">
+                <div class="icon">⚡</div>
+                <h4>Тездик</h4>
+                <p>Тез чечим кабыл алуу</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🦁</div>
+                <h4>Эр жүрөктүүлүк</h4>
+                <p>Салгылашта коркпогондук</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🤝</div>
+                <h4>Берилгендик</h4>
+                <p>Манаска чын дили менен кызмат</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">⚔️</div>
+                <h4>Жоокерлик</h4>
+                <p>Согуш өнөрүн билүү</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🌟</div>
+                <h4>Келечек</h4>
+                <p>Жаш баатырлардын мыктысы</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🎯</div>
+                <h4>Максаттуулук</h4>
+                <p>Ар дайым максатка умтулуу</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цитата -->
+    <section class="content-section">
+        <div class="quote-box">
+            <p>«Сыргак — жаш болсо да, жүрөгү эрдикке толгон баатыр. Ал келечекте кыргыз элинин таянычы болот.»</p>
+            <p class="author">— Эпос боюнча</p>
+        </div>
+    </section>
+
+    <!-- Эпостогу ролу -->
+    <section class="content-section">
+        <h2 class="section-title">Эпостогу ролу</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>⚔️ Жоокер</h2>
+                <p>Сыргак Манастын негизги жоокерлеринин бири болгон. Ал жаш болсо да, эң алдыңкы сапта туруп, душмандар менен салгылашкан. Анын тез чечимдүүлүгү жана эрдиги кыргыз аскерлерине зор колдоо берген.</p>
+                <p>Сыргактын жоокердик жөндөмдүүлүгү жана тажрыйбасы аны Манастын эң ишенимдүү жоокерлеринин бирине айланган. Ал ар дайым оор тапшырмаларды аткарып, Манастын ишенине акылган.</p>
+            </div>
+            <div class="info-card">
+                <h2>🌟 Келечектин баатыры</h2>
+                <p>Сыргак кыргыз элинин келечегин символдоштурат. Ал жаш болсо да, эрдиги жана акылмандыгы менен айырмаланып, келечекте улуу баатыр боло турганын көрсөткөн.</p>
+                <p>Манастын өлүмүнөн кийин Сыргак да анын уулу Семетейди колдогон. Бул анын Манаска болгон берилгендигинин жана кыргыз элине кызмат кылууга даяр экенин көрсөтөт.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats-section">
+        <h2 class="section-title">Сыргак жөнүндө кызыктуу фактылар</h2>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="number">50+</span>
+                <span class="label">Салгылаш</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">Жаш</span>
+                <span class="label">Бирок эрдүү</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">∞</span>
+                <span class="label">Берилгендик</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">3</span>
+                <span class="label">Бөлүмдө катышуу</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Навигация -->
+    <div style="text-align: center; margin: 40px 0;">
+        <a href="chubak.html" class="btn btn-outline">← Мурдагы баатыр: Чубак</a>
+        <a href="episodes.html" class="btn btn-primary" style="margin-left: 15px;">Эпизоддорго өтүү →</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>МАНАС</h3>
+                <p>Кыргыз элинин улуу эпосу — көптөгөн муундардын турмушу, тарыхы жана акылмандыгынын энциклопедиясы.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Баатырлар</h4>
+                <ul>
+                    <li><a href="manas.html">Манас</a></li>
+                    <li><a href="bakai.html">Бакай</a></li>
+                    <li><a href="almambet.html">Алмамбет</a></li>
+                    <li><a href="chubak.html">Чубак</a></li>
+                    <li><a href="syrgak.html">Сыргак</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="../index.html">Башкы</a></li>
+                    <li><a href="episodes.html">Эпизод</a></li>
+                    <li><a href="women.html">Кыздар</a></li>
+                    <li><a href="manaschi.html">Манасчылар</a></li>
+                    <li><a href="variants.html">Вариантар</a></li>
+                    <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                    <li><a href="quiz.html">Викторина</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Манас Эпосу. Кыргыз маданиятына сүйүү менен түзүлгөн 🇰🇬</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Бакай - Манастын акылман кеңешчиси, келечекти көрүү касиетине ээ. Эпостогу анын ролу жөнүндө билиңиз.">
+    <title>Бакай - Манастын акылман кеңешчиси</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-page {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1600') center/cover;
+            opacity: 0.1;
+        }
+        
+        .hero-page h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-page .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content-section {
+            padding: 80px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1a1a2e;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #e94560, #0f3460);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+
+        .photo-section {
+            margin-bottom: 60px;
+        }
+
+        .main-image {
+            width: 100%;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .info-card h2 {
+            color: #0f3460;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-card p {
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .traits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .trait-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .trait-box:hover {
+            transform: scale(1.05);
+        }
+
+        .trait-box .icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .trait-box h4 {
+            color: #0f3460;
+            margin-bottom: 5px;
+        }
+
+        .trait-box p {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .quote-box {
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+            padding: 60px 40px;
+            border-radius: 20px;
+            margin: 60px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .quote-box p {
+            font-size: 1.5rem;
+            font-style: italic;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .quote-box .author {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .stats-section {
+            background: #f8f9fa;
+            padding: 60px 20px;
+            border-radius: 20px;
+            margin: 40px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item .number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #e94560;
+            display: block;
+        }
+
+        .stat-item .label {
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .hero-page h1 {
+                font-size: 2.5rem;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Башкы</a></li>
+                <li class="dropdown">
+                    <a href="#">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="episodes.html">Эпизод</a></li>
+                <li><a href="women.html">Кыздар</a></li>
+                <li><a href="manaschi.html">Манасчылар</a></li>
+                <li><a href="variants.html">Вариантар</a></li>
+                <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                <li><a href="quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header страницы -->
+    <section class="hero-page">
+        <div>
+            <h1>🧙 Бакай</h1>
+            <p class="subtitle">Акылман кеңешчи • Пайгамбар • Тарыхчы</p>
+        </div>
+    </section>
+
+    <!-- Фото секциясы -->
+    <section class="content-section">
+        <div class="photo-section" style="text-align: center;">
+             <img src="images/images_13.jpeg" 
+                    alt="images"
+                     class="main-image" style="width: 350px; max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.25); display: block; margin: 20px auto;">
+            <p style="color: #666; margin-top: 15px;">Бакай — Манастын эң жакын досу жана акылман кеңешчиси</p>
+        </div>
+    </section>
+
+    <!-- Информация о Бакае -->
+    <section class="content-section">
+        <h2 class="section-title">Бакай ким?</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>🧙 Акылман кеңешчи</h2>
+                <p>Бакай — «Манас» эпосунун негизги каармандарынын бири, башкы баатырдын эң жакын досу жана акылман кеңешчиси. Ал келечекти көрүүгө өзгөчө касиетке жана турмушту терең түшүнүүгө ээ, бул аны Манастын бардык иш-аракеттеринде ажырагыс жолдош кылат.</p>
+                <p>Бакай кадимки уруулардан чыккан жана жаш кезинен эле өзгөчө жөндөмдүүлүктөрүн көрсөткөн. Анын акылмандыгы жана көрөгөчтүгү кыргыз урууларынын арасында урмат-сыйга ээ болгон. Манас дагы, ыйман күчкө жана бийликке ээ болуп, дайыма Бакайдын кеңештерин угат.</p>
+                <p>«Бакай» ысымы «тагдыр» же «мөөнөт» дегенди түшүндүрөт, бул анын алдын ала көрө билүүсүн жана адамдарды алардын тагдырына ылайык багыттоо жөндөмдүүлүгүн символдоштурат.</p>
+            </div>
+            <div class="info-card">
+                <h2>🔮 Келечекти көрүү касиети</h2>
+                <p>Бакайдын өзгөчө касиети бар — келечекти көрүү жөндөмдүүлүгү. Бул жөндөмдүүлүк ар кандай формада көрүнөт: пайгамбардык түштөр, көрүнүштөр, окуялардын жүрүшүн интуитивдүү түшүнүү. Анын алдын ала айткандары дайыма ишке ашат, ошондуктан анын сөздөрүнө өзгөчө көңүл бурат.</p>
+                <p>Эпостогу көптөгөн маанилүү чечимдер Бакайдын келечекти көрүүсү аркылуу кабыл алынат. Ал Манасты коркунучтардан эскерттип, салгылаштын жыйынтыгын алдын ала айтып, качан аракет кылуу керек, качан күтүү жакшы экенин кеңеш берет.</p>
+                <p>Ошону менен катар Бакай эч качан өз касиетин жаман максатта колдонбойт. Ал тагдыр — татаал жып, жана ар кандай билимди ачып берүү туура эмес экенин түшүнөт. Анын акылмандыгы — убагында жана керектүү формада чындыкты айта билүүдө.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Мүнөзү жана сапаттары</h2>
+        <div class="traits-grid">
+            <div class="trait-box">
+                <div class="icon">🔮</div>
+                <h4>Көрөгөчтүк</h4>
+                <p>Келечекти көрүү жөндөмдүүлүгү</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">📚</div>
+                <h4>Акылмандык</h4>
+                <p>Турмушту терең түшүнүү</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">⚖️</div>
+                <h4>Адилеттүүлүк</h4>
+                <p>Баалоодо объективдүүлүк</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🗣️</div>
+                <h4>Сөзмөрдүк</h4>
+                <p>Сөздө ишендирүү жөндөмдүүлүгү</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">🤝</div>
+                <h4>Ийгилик</h4>
+                <p>Достукка берилгендик</p>
+            </div>
+            <div class="trait-box">
+                <div class="icon">📜</div>
+                <h4>Тарыхчы</h4>
+                <p>Эл тарыхын билүү</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цитата -->
+    <section class="content-section">
+        <div class="quote-box">
+            <p>«Бакай — кыргыз элинин акылмандыгынын жана руханий күчүнүн символу. Ал күч менен акылдын теңдештигин чагылдырат.»</p>
+            <p class="author">— Эпосту изилдөөчүлөр</p>
+        </div>
+    </section>
+
+    <!-- Эпостогу ролу -->
+    <section class="content-section">
+        <h2 class="section-title">Эпостогу ролу</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h2>🎯 Кеңешчи</h2>
+                <p>Бакайдын пикирин Манас гана эмес, башка баатырлар да угат. Ал талааш-тарташтарды чечүүгө, оор кырдоолордон чыгуу жолун табууга жана салмактуу чечимдерди кабыл алууга жардам берет.</p>
+                <p>Бакайдын кеңештери ар дайым элдин кызыкчылыгын көздөйт. Ал кыска мөөнөттүү пайдадан көрө узак мөөнөттүү пайданы танайт. Анын акылмандыгы кыргыз коомунун биримдигин сактоодо маанилүү роль ойнойт.</p>
+            </div>
+            <div class="info-card">
+                <h2>🕊️ Дипломат</h2>
+                <p>Бакай көп учурда элчи жана сүйлөшүү жүргүзүүчү катары чыгат. Анын акылмандыгы жана сөзмөрдүгү союздарды түзүүгө жана чыр-чатакты алдын алууга жардам берет. Тактап айтканда, Алмамбетти Манаска кошулууга ынандырган.</p>
+                <p>Бакай ар кандай маданияттар жана элдер менен тил табыша билген. Анын дипломатиялык жөндөмдүүлүгү эпостогу көптөгөн конфликттерди чечүүдө ажырагыс роль ойногон.</p>
+            </div>
+            <div class="info-card">
+                <h2>📜 Тарых сактоочу</h2>
+                <p>Бакай өз элинин тарыхын жана салттарын терең билет. Ал ата-бабалар жөнүндө эстеликти сактап, билимдерди кийинки муундарга өткөзөт, бул аны жандуу байланыштыруучу шакекче кылат.</p>
+                <p>Кыргыз оозеки салтында тарыхты сактоо өтө маанилүү болгон. Бакай бул салтты сактап, кыргыз элинин улуулугун жана тарыхый эскерүүсүн муундан муунга өткөргөн.</p>
+            </div>
+            <div class="info-card">
+                <h2>⚔️ Жоокер</h2>
+                <p>Бакай акылман кеңешчи болсо да, ал жоокер да. Ал Манас менен бирге көптөгөн салгылаштарга катышкан жана эрдик көрсөткөн. Анын куралдары — накта куралдар гана эмес, акыл жана тажрыйба да.</p>
+                <p>Бакайдын салгылаштагы ролу көбүнчө стратегиялык болгон. Ал душмандын максаттарын алдын ала билип, аскерлерди туура багытта жеткирген. Анын акылмандыгы көптөгөн жоокерлердин өмүрүн сактаган.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Манас менен мамилеси -->
+    <section class="content-section">
+        <h2 class="section-title">Манас менен мамилеси</h2>
+        <div class="info-card" style="max-width: 900px; margin: 0 auto;">
+            <p style="font-size: 1.1rem; line-height: 1.8; color: #444;">Бакай жана Манастын мамилеси — кыргыз эпосундагы эң бекем достуктардын бири. Бул мамиле өз ара урматтоо, ишеним жана бириккен максаттарга негизделген. Манас Бакайды баалап, аны керектүү убакта угат, Бакай болсо Манаска ак ниети менен кызмат кылат.</p>
+            <p style="font-size: 1.1rem; line-height: 1.8; color: #444;">Манастын трагедиялуу өлүмүнөн кийин Бакай анын уулу Семетейди тарбиялоого жардам берген. Ал Семетейге атасынын ишин улантуу үчүн керектүү билимдерди жана тарбияны берген. Бул Бакайдын Манаска болгон берилгендигин жана достугунун чыныгы экенин көрсөтөт.</p>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats-section">
+        <h2 class="section-title">Бакай жөнүндө кызыктуу фактылар</h2>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="number">100+</span>
+                <span class="label">Алдын ала айткандар</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">3</span>
+                <span class="label">Бөлүмдө катышуу</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">∞</span>
+                <span class="label">Акылмандык</span>
+            </div>
+            <div class="stat-item">
+                <span class="number">1</span>
+                <span class="label">Эң жакын дос</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Навигация -->
+    <div style="text-align: center; margin: 40px 0;">
+        <a href="manas.html" class="btn btn-outline">← Мурдагы баатыр: Манас</a>
+        <a href="almambet.html" class="btn btn-primary" style="margin-left: 15px;">Кийинки баатыр: Алмамбет →</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>МАНАС</h3>
+                <p>Кыргыз элинин улуу эпосу — көптөгөн муундардын турмушу, тарыхы жана акылмандыгынын энциклопедиясы.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Баатырлар</h4>
+                <ul>
+                    <li><a href="manas.html">Манас</a></li>
+                    <li><a href="bakai.html">Бакай</a></li>
+                    <li><a href="almambet.html">Алмамбет</a></li>
+                    <li><a href="chubak.html">Чубак</a></li>
+                    <li><a href="syrgak.html">Сыргак</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="../index.html">Башкы</a></li>
+                    <li><a href="episodes.html">Эпизод</a></li>
+                    <li><a href="women.html">Кыздар</a></li>
+                    <li><a href="manaschi.html">Манасчылар</a></li>
+                    <li><a href="variants.html">Вариантар</a></li>
+                    <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                    <li><a href="quiz.html">Викторина</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Манас Эпосу. Кыргыз маданиятына сүйүү менен түзүлгөн 🇰🇬</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

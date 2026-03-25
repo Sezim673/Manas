@@ -1,0 +1,11 @@
+website/pages/almambet.html
+website/pages/bakai.html
+website/pages/chubak.html
+website/pages/episodes.html
+website/pages/manas.html
+website/pages/manaschi.html
+website/pages/quiz.html
+website/pages/syrgak.html
+website/pages/variants.html
+website/pages/women.html
+website/index.html

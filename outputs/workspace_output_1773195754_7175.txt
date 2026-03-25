@@ -1,0 +1,17 @@
+total 40
+drwxr-xr-x 6 root root  4096 Mar 10 23:18 .
+drwxr-xr-x 6 user user  4096 Mar 11 02:08 ..
+drwxr-xr-x 2 root root  4096 Mar 10 23:17 css
+drwxr-xr-x 2 root root  4096 Mar 10 23:13 images
+-rw-r--r-- 1 root root 14059 Mar 11 02:07 index.html
+drwxr-xr-x 2 root root  4096 Mar 10 23:20 js
+drwxr-xr-x 2 root root  4096 Mar 10 23:28 pages
+total 96
+drwxr-xr-x 2 root root  4096 Mar 10 23:28 .
+drwxr-xr-x 6 root root  4096 Mar 10 23:18 ..
+-rw-r--r-- 1 root root 15155 Mar 11 02:14 almambet.html
+-rw-r--r-- 1 root root 14016 Mar 11 02:12 bakai.html
+-rw-r--r-- 1 root root 15466 Mar 11 02:16 chubak.html
+-rw-r--r-- 1 root root 12890 Mar 11 02:10 manas.html
+-rw-r--r-- 1 root root  5829 Mar 11 02:20 quiz.html
+-rw-r--r-- 1 root root 16271 Mar 11 02:19 syrgak.html

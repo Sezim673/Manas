@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Манас эпосунун варианттары</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-page {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Manas_monument_in_Bishkek.jpg/1280px-Manas_monument_in_Bishkek.jpg') center/cover;
+            opacity: 0.2;
+        }
+        
+        .hero-page h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-page p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 700px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .variants-section {
+            padding: 80px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1a1a2e;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #e94560, #0f3460);
+            margin: 15px auto 0;
+            border-radius: 2px;
+        }
+        
+        .variant-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+            transition: transform 0.3s ease;
+        }
+        
+        .variant-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .variant-header {
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+            color: white;
+            padding: 30px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+        
+        .variant-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255,255,255,0.3);
+            flex-shrink: 0;
+        }
+        
+        .variant-title {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .variant-subtitle {
+            opacity: 0.8;
+            font-size: 1.1rem;
+        }
+        
+        .variant-content {
+            padding: 40px;
+        }
+        
+        .variant-content h3 {
+            color: #0f3460;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .variant-content h3::before {
+            content: '📖';
+        }
+        
+        .variant-content p {
+            color: #444;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #e94560;
+            display: block;
+        }
+        
+        .stat-label {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .features-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .feature-tag {
+            background: linear-gradient(135deg, #e94560, #0f3460);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .intro-text {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 50px;
+            border-left: 5px solid #e94560;
+        }
+        
+        .intro-text p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .comparison-table th {
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        .comparison-table td {
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-page h1 {
+                font-size: 2.5rem;
+            }
+            
+            .variant-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .variant-image {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .variant-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">🏔️ Манас</a>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Башкы</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="manas.html">Манас</a>
+                        <a href="bakai.html">Бакай</a>
+                        <a href="almambet.html">Алмамбет</a>
+                        <a href="chubak.html">Чубак</a>
+                        <a href="syrgak.html">Сыргак</a>
+                    </div>
+                </div>
+                <a href="episodes.html" class="nav-link">Эпизод</a>
+                <a href="women.html" class="nav-link">Кыздар</a>
+                <a href="manaschi.html" class="nav-link">Манасчылар</a>
+                <a href="variants.html" class="nav-link active">Вариантар</a>
+                <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                <a href="quiz.html" class="nav-link">Викторина</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-page">
+        <div>
+            <h1>📜 Манас эпосунун варианттары</h1>
+            <p>Кыргыз элинин баалуу мурастары - ар кайсы манасчылардын варианттары</p>
+        </div>
+    </section>
+
+    <section class="variants-section">
+        <div class="intro-text">
+            <p>«Манас» эпосу кылымдар бою оозеки түрдө сакталып, ар кайсы манасчылар аркылуу муундан муунга өткөн. Ар бир манасчы өз вариантын айтуу менен эпостун мазмунун байытып, өзүнчө стилин жараткан. Учурда «Манас» эпосунун жүздөгөн варианттары белгилүү, алардын ичинен эң белгилүүлөрү төмөндө келтирилген.</p>
+        </div>
+
+        <h2 class="section-title">Белгилүү варианттар</h2>
+
+        <!-- Сагымбай Орозбаковдун варианты -->
+        <div class="variant-card">
+            <div class="variant-header">
+                <img src="images/images_2.jpeg" 
+                    alt="images"
+                 class="variant-image">
+                <div>
+                    <h3 class="variant-title">Сагымбай Орозбаковдун варианты</h3>
+                    <p class="variant-subtitle">Эң толук жана белгилүү вариант</p>
+                </div>
+            </div>
+            <div class="variant-content">
+                <h3>Вариант жөнүндө</h3>
+                <p>Сагымбай Орозбаковдун варианты «Манас» эпосунун эң толук жана кеңири белгилүү версиясы болуп эсептелет. Бул вариант 1920-1924-жылдары жаздырылып алынган. Сагымбай өзүнүн вариантын 400 000 түрмөк ыр саптарынан турган чыгарма катары айткан. Бул вариантта Манастын төрөлүшүнөн баштап, өлүмүнө чейинки окуялар кеңири чагылдырылган.</p>
+                
+                <p>Сагымбайдын варианты «Манас» эпосунун классикалык версиясы деп эсептелет жана бул варианттын негизинде эпостун көптөгөн басылмалары даярдалган. Вариантта Манастын баатырдык иштери, анын достору менен мамилеси, үй-бүлөсү жана элге кылган кызматы толук сүрөттөлөт.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">400 000+</span>
+                        <span class="stat-label">Ыр сабы</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1920-1924</span>
+                        <span class="stat-label">Жаздырылган жылдары</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">18</span>
+                        <span class="stat-label">Том</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1</span>
+                        <span class="stat-label">Толук бөлүм</span>
+                    </div>
+                </div>
+
+                <div class="features-list">
+                    <span class="feature-tag">Классикалык вариант</span>
+                    <span class="feature-tag">Толук сакталган</span>
+                    <span class="feature-tag">Басылган версия</span>
+                    <span class="feature-tag">Мектеп программасында</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Саякбай Каралаевдин варианты -->
+        <div class="variant-card">
+            <div class="variant-header">
+                <img src="images/images_3.jpeg" 
+                    alt="images" 
+                    class="variant-image">
+                <div>
+                    <h3 class="variant-title">Саякбай Каралаевдин варианты</h3>
+                    <p class="variant-subtitle">Эң узун жана поэтикалык вариант</p>
+                </div>
+            </div>
+            <div class="variant-content">
+                <h3>Вариант жөнүндө</h3>
+                <p>Саякбай Каралаевдин варианты «Манас» эпосунун эң узун версиясы болуп саналат. Бул вариант «Манас», «Семетей» жана «Сейтек» үч бөлүмдөн турат. Саякбайдын варианты 500 000ден ашык ыр саптарынан турат жана аны айтып бүтүүгө бир нече ай убакыт керек болот.</p>
+                
+                <p>Саякбай Каралаев эпосту айтуунун өзгөчө стили менен айырмаланган. Ал ырларды аткарууда обондуу үнүн, мимикасын жана жаратылыш көрүнүштөрүн элестеткен кыймыл-аракеттерди колдонгон. Бул вариантта каармандардын психологиялык абалы терең ачылып, эпикалык баяндоо менен лирикалык ырлар айкалышып келет.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">500 000+</span>
+                        <span class="stat-label">Ыр сабы</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Бөлүм</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1930-1971</span>
+                        <span class="stat-label">Жаздырылган жылдары</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">35</span>
+                        <span class="stat-label">Том</span>
+                    </div>
+                </div>
+
+                <div class="features-list">
+                    <span class="feature-tag">Эң узун вариант</span>
+                    <span class="feature-tag">Үч бөлүм</span>
+                    <span class="feature-tag">Поэтикалык стил</span>
+                    <span class="feature-tag">Терең психология</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Тоголок Молдонун варианты -->
+        <div class="variant-card">
+            <div class="variant-header">
+                <img src="images/images_4.jpeg" 
+                    alt="images"
+                    class="variant-image">
+                <div>
+                    <h3 class="variant-title">Тоголок Молдонун варианты</h3>
+                    <p class="variant-subtitle">Дидактикалык жана агартуучулук маанидеги вариант</p>
+                </div>
+            </div>
+            <div class="variant-content">
+                <h3>Вариант жөнүндө</h3>
+                <p>Тоголок Молдо (Байымбет Абдыракманов) өз вариантын жазуу аркылуу жараткан. Бул вариантта агартуучулук жана дидактикалык маани күчтүү. Тоголок Молдо эпостун каармандары аркылуу элге тарбиялык насааттарды берүүгө умтулган.</p>
+                
+                <p>Тоголок Молдонун варианты «Манас» эпосун жазуу түрүндө сактоого аракет кылган алгачкы манасчылардын бири. Ал өз чыгармасында элдин турмуш-тиричилигин, салт-санаасын жана адеп-ахлагын чагылдырган. Бул вариант мектеп окуучулары үчүн абдан пайдалуу.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">100 000+</span>
+                        <span class="stat-label">Ыр сабы</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Жазуу</span>
+                        <span class="stat-label">Түрү</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Тарбиялык</span>
+                        <span class="stat-label">Маани</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">20</span>
+                        <span class="stat-label">Чыгарма</span>
+                    </div>
+                </div>
+
+                <div class="features-list">
+                    <span class="feature-tag">Жазма вариант</span>
+                    <span class="feature-tag">Тарбиялык маани</span>
+                    <span class="feature-tag">Окулуга оңой</span>
+                    <span class="feature-tag">Мектеп үчүн</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Балыкооз варианты -->
+        <div class="variant-card">
+            <div class="variant-header">
+                  <img src="images/images_5.jpeg" 
+                    alt="images"
+                        class="variant-image">
+                <div>
+                    <h3 class="variant-title">Балыкооздун варианты</h3>
+                    <p class="variant-subtitle">Байыркы салттын жарчысы</p>
+                </div>
+            </div>
+            <div class="variant-content">
+                <h3>Вариант жөнүндө</h3>
+                <p>Балыкооз (Балыкооз Сарык) XIX кылымдын экинчи жарымында жашаган ири манасчы. Анын варианты байыркы салтты сактоо жагынан өзгөчө баалуу. Балыкооздун вариантында элдик оозеки чыгармачылыктын эң байыркы белгилери сакталган.</p>
+                
+                <p>Балыкооз эпосту айтууда өзүнүн күчтүү добушу жана жандуу маанайы менен айырмаланган. Ал айтып жатканда угуучуларды гипнозго окшоп, эпостогу окуяларды көргөндөй болушкан. Бул вариант кийинки манасчыларга чоң таасир берген.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">200 000+</span>
+                        <span class="stat-label">Ыр сабы</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">XIX</span>
+                        <span class="stat-label">Кылым</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Байыркы</span>
+                        <span class="stat-label">Салт</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Классик</span>
+                        <span class="stat-label">Манасчы</span>
+                    </div>
+                </div>
+
+                <div class="features-list">
+                    <span class="feature-tag">Байыркы салт</span>
+                    <span class="feature-tag">Күчтүү добуш</span>
+                    <span class="feature-tag">Таасирдүү</span>
+                    <span class="feature-tag">Негизги вариант</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Келдибек варианты -->
+        <div class="variant-card">
+            <div class="variant-header">
+                    <img src="images/images_6.jpeg" 
+                    alt="images"
+                        class="variant-image">
+                    <h3 class="variant-title">Келдибектин варианты</h3>
+                    <p class="variant-subtitle">Ысык-Көлдүк мектептин өкүлү</p>
+                </div>
+            </div>
+            <div class="variant-content">
+                <h3>Вариант жөнүндө</h3>
+                <p>Келдибек Эшмамбет уулу Ысык-Көл аймагында тараган манасчылык мектептин өкүлү. Анын варианты Ысык-Көл кыргыздарынын оозеки чыгармачылыгынын өзгөчөлүктөрүн чагылдырат. Келдибек кичинекейинен эпосту угуп, чоң манасчылардан үйрөнгөн.</p>
+                
+                <p>Келдибектин вариантында Манастын бала чагы, анын эрдиктери жана достору менен болгон мамилеси өзгөчө сүрөттөлөт. Бул вариант жергиликтүү салт-санааларды жана тилдик өзгөчөлүктөрдү сактап калган.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">150 000+</span>
+                        <span class="stat-label">Ыр сабы</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Ысык-Көл</span>
+                        <span class="stat-label">Мектеп</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Жергиликтүү</span>
+                        <span class="stat-label">Салт</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">XIX-XX</span>
+                        <span class="stat-label">Кылым</span>
+                    </div>
+                </div>
+
+                <div class="features-list">
+                    <span class="feature-tag">Ысык-Көл мектеби</span>
+                    <span class="feature-tag">Жергиликтүү салт</span>
+                    <span class="feature-tag">Өзгөчө стиль</span>
+                    <span class="feature-tag">Тилдик байлык</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Шапак Рысмендеевдин варианты -->
+        <div class="variant-card">
+            <div class="variant-header">
+                    <img src="images/images_7.jpeg" 
+                    alt="images"
+                        class="variant-image">
+                <div>
+                    <h3 class="variant-title">Шапак Рысмендеевдин варианты</h3>
+                    <p class="variant-subtitle">Түштүк Кыргызстандык мектеп</p>
+                </div>
+            </div>
+            <div class="variant-content">
+                <h3>Вариант жөнүндө</h3>
+                <p>Шапак Рысмендеев Түштүк Кыргызстан аймагында тараган манасчылык мектептин өкүлү. Анын варианты түштүк кыргыздарынын тилинин жана маданиятынын өзгөчөлүктөрүн чагылдырат. Шапак өз вариантын XX кылымдын биринчи жарымында жаздырган.</p>
+                
+                <p>Шапактын вариантында Манастын Ала-Тоого келиши, элди бириктирүүсү жана сырткы душмандар менен күрөшү өзгөчө баса белгиленет. Бул вариант түштүк кыргыз урууларынын тарыхын изилдөөдө маанилүү булак болуп эсептелет.</p>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number">180 000+</span>
+                        <span class="stat-label">Ыр сабы</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Түштүк</span>
+                        <span class="stat-label">Мектеп</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">XX</span>
+                        <span class="stat-label">Кылым</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Тарыхый</span>
+                        <span class="stat-label">Маани</span>
+                    </div>
+                </div>
+
+                <div class="features-list">
+                    <span class="feature-tag">Түштүк мектеп</span>
+                    <span class="feature-tag">Жергиликтүү тил</span>
+                    <span class="feature-tag">Тарыхый булак</span>
+                    <span class="feature-tag">Уруулук салт</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Салыштырма таблица</h2>
+
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Манасчы</th>
+                    <th>Мезгил</th>
+                    <th>Ыр саны</th>
+                    <th>Өзгөчөлүгү</th>
+                    <th>Бөлүмдөр</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Сагымбай Орозбаков</strong></td>
+                    <td>1867-1930</td>
+                    <td>400 000+</td>
+                    <td>Классикалык</td>
+                    <td>Манас</td>
+                </tr>
+                <tr>
+                    <td><strong>Саякбай Каралаев</strong></td>
+                    <td>1894-1971</td>
+                    <td>500 000+</td>
+                    <td>Эң толук</td>
+                    <td>Манас, Семетей, Сейтек</td>
+                </tr>
+                <tr>
+                    <td><strong>Тоголок Молдо</strong></td>
+                    <td>1860-1942</td>
+                    <td>100 000+</td>
+                    <td>Жазма, тарбиялык</td>
+                    <td>Манас</td>
+                </tr>
+                <tr>
+                    <td><strong>Балыкооз</strong></td>
+                    <td>XIX к.</td>
+                    <td>200 000+</td>
+                    <td>Байыркы салт</td>
+                    <td>Манас</td>
+                </tr>
+                <tr>
+                    <td><strong>Келдибек</strong></td>
+                    <td>XIX-XX к.</td>
+                    <td>150 000+</td>
+                    <td>Ысык-Көл мектеби</td>
+                    <td>Манас</td>
+                </tr>
+                <tr>
+                    <td><strong>Шапак Рысмендеев</strong></td>
+                    <td>1880-1962</td>
+                    <td>180 000+</td>
+                    <td>Түштүк мектеп</td>
+                    <td>Манас</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 Манас Эпосу - Мектеп окуучулары үчүн образовательдык сайт</p>
+        </div>
+    </footer>
+</body>
+</html>

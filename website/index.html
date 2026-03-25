@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Манас эпосу - кыргыз элинин эң улуу мурасы. Баатырлар, тарых жана маданий маани жөнүндө билиңиз.">
+    <title>Манас эпосу - Кыргыз элинин жүрөгү</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+<style>
+/* Additional styles for new sections */
+.epic-timeline {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    padding: 80px 20px;
+    color: white;
+}
+
+.timeline-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.timeline-item {
+    background: rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 30px;
+    border-left: 4px solid #ffd700;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.timeline-item:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.15);
+}
+
+.timeline-item h3 {
+    color: #ffd700;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.timeline-item p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.epic-features {
+    background: linear-gradient(180deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 80px 20px;
+}
+
+.features-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-box {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .feature-box {
+        grid-template-columns: 1fr;
+    }
+}
+
+.feature-image {
+    border-radius: 16px;
+    overflow: hidden;
+    height: 300px;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.feature-content h3 {
+    font-size: 1.8rem;
+    color: #1a1a2e;
+    margin-bottom: 20px;
+}
+
+.feature-content p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.quick-links {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 80px 20px;
+}
+
+.quick-links-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.link-card {
+    background: rgba(255,255,255,0.15);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s;
+    text-decoration: none;
+    color: white;
+}
+
+.link-card:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-5px);
+}
+
+.link-card-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.link-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.link-card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+</style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">М</div>
+                <span class="nav-logo-text">МАНАС</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Башкы</a></li>
+                <li class="dropdown">
+                    <a href="#heroes">Баатырлар ▾</a>
+                    <div class="dropdown-content">
+                        <a href="pages/manas.html">Манас</a>
+                        <a href="pages/bakai.html">Бакай</a>
+                        <a href="pages/almambet.html">Алмамбет</a>
+                        <a href="pages/chubak.html">Чубак</a>
+                        <a href="pages/syrgak.html">Сыргак</a>
+                    </div>
+                </li>
+                <li><a href="pages/episodes.html">Эпизод</a></li>
+                <li><a href="pages/women.html">Кыздар</a></li>
+                <li><a href="pages/manaschi.html">Манасчылар</a></li>
+                <li><a href="pages/variants.html">Вариантар</a></li>
+                <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                <li><a href="pages/quiz.html">Викторина</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero секциясы -->
+    <section class="hero">
+        <div class="hero-decoration"></div>
+        <div class="hero-content">
+            <span class="hero-badge">🏛️ ЮНЕСКОнун маданий мурапы</span>
+            <h1 class="hero-title">МАНАС</h1>
+            <p class="hero-subtitle">Кыргыз элинин улуу эпосу, Манас баатырдын жана анын нөкөрлөрүнүн эркиндик жана адилеттик үчүн күрөшүн баяндайт</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Кененирээк</a>
+                <a href="#heroes" class="btn btn-outline">Баатырлар менен таанышуу</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- "Эпос жөнүндө" секциясы -->
+    <section class="about-section" id="about">
+        <div class="section-header">
+            <span class="section-badge">Эпос жөнүндө</span>
+            <h2 class="section-title">Кыргыз маданиятынынын казынасы</h2>
+            <p class="section-subtitle">«Манас» эпосу — жөн гана чыгарма эмес, бул кыргыз элинин жашоо-тиричилигинин, тарыхынын, салт-санаасынын жана даанышмандыгынын энциклопедиясы</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="about-icon">📜</div>
+                <h3>500 000+ сап</h3>
+                <p>«Манас» — дүйнөдөгү эң узун эпос. Толук варианты 500 миңден ашык ыр саптарын камтыйт, бул аны дүйнөлүк маданияттын уникалдуу кубулушуна айлантып турат. Эпос үч бөлүмдөн турат: «Манас», «Семетей» жана «Сейтек».</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">🎵</div>
+                <h3>Оозеки салт</h3>
+                <p>Эпос муундан муунга оозеки түрдө манасчылар аркылуу өткөн — мындай көркөм айтуучулар көп кылымдар бою эпосту жатка билип атып келишкен. Манасчылык өнөрү өзгөчө шыктануу, импровизация жөндөмдүүлүгү менен айырмаланат.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">🌍</div>
+                <h3>ЮНЕСКОнун мурапы</h3>
+                <p>2013-жылы «Манас» эпосу ЮНЕСКОнун адамзаттын материалдык эмес маданий мурапынын Тизмесине «Манас» дастанын айтуу өнөрү катары киргизилди. Бул кыргыз маданиятынын дүйнөлүк деңгээлде таанылуусу.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">⚔️</div>
+                <h3>Үчилтик</h3>
+                <p>Эпос үч бөлүмдөн турат: «Манас», «Семетей» жана «Сейтек» — булар үч муундагы баатырлардын элиниз көз карандысыздыгы үчүн күрөшүн баяндайт. Ар бир бөлүм өзүнчө чыгарма катары да маанилүү.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">📚</div>
+                <h3>Тарыхый жазма</h3>
+                <p>Эпосто чыныгы тарыхый окуялар, кыргыз элинин жашоо-тиричилиги, салт-санаасы жана дүйнө таанымы көп кылымдар бою чагылдырылган. Эпос — кыргыз элинин тарыхый эстутуму.</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon">🎭</div>
+                <h3>Жашоочу салт</h3>
+                <p>Бүгүнкү күндө эпос жашоосун улантуулар бар: манасчылардын конкурстары өткөрүлүп, спектаклдер коюлуп, мектептерде жана жогорку окуу жайларында окутулуп жатат. «Манас» — жашап турган маданий феномен.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Эпос тууралуу көбүрөөк -->
+    <section class="epic-features">
+        <div class="features-container">
+            <div class="section-header">
+                <span class="section-badge">Тереңирээк</span>
+                <h2 class="section-title">Эпостун мааниси</h2>
+                <p class="section-subtitle">«Манас» эпосу — бул бүтүндөй бир цивилизациянын руханий чагылдыруусу</p>
+            </div>
+            
+            <div class="feature-box">
+                <div class="feature-content">
+                    <h3>🗺️ Эпостун географиясы</h3>
+                    <p>«Манас» эпосунда кыргыз элинин жашаган аймактары, тоолору, өзөндөрү жана шаарлары чагылдырылган. Ала-Тоо, Ысык-Көл, Талас — бул жерлер эпостогу баатырлардын иш-аракеттеринин чечүүчү орду.</p>
+                    <p>Эпос аркылуу биз кыргыз элинин айыл-чарбачылык, кол өнөрчүлүк жана соода жүргүзгөн жолдорун көрөбүз.</p>
+                </div>
+            </div>
+            
+            <div class="feature-box">
+                <div class="feature-content">
+                    <h3>⚖️ Коомдук түзүлүш</h3>
+                    <p>Эпосто кыргыз коомундагы мамилелер, бийлик структурасы, сот башкаруу жана салттуу укук чагылдырылган. Манас баатыр — элдин биримдигинин символу.</p>
+                    <p>Бакайдын кеңешчилиги, Алмамбеттин данышмандыгы, Чубактын берилгендиги — ар бир каарман өзүнчө кесепетти түшүндүрөт.</p>
+                </div>
+            </div>
+
+            <div class="feature-box">
+                <div class="feature-content">
+                    <h3>🎭 Каармандар системасы</h3>
+                    <p>Эпосто 100дөн ашык негизги каарман бар: баатырлар, кыздар, карылар, душмандар. Ар биринин өзүнчө образы, тили жана мүнөзү бар.</p>
+                    <p>Каныкей — акылдуулуктун жана берилгендиктин символу. Чачыкей — сулуулуктун жана кайраттуулуктун үлгүсү.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Эпос тарыхы -->
+    <section class="epic-timeline">
+        <div class="timeline-container">
+            <div class="section-header" style="color: white;">
+                <span class="section-badge" style="background: rgba(255,215,0,0.2); color: #ffd700;">Тарых</span>
+                <h2 class="section-title" style="color: white;">Эпостун калыптанышы</h2>
+                <p class="section-subtitle" style="color: #ccc;">«Манас» эпосунун миң жылдык тарыхы</p>
+            </div>
+            
+            <div class="timeline-grid">
+                <div class="timeline-item">
+                    <h3>🏮 IX-X кылымдар</h3>
+                    <p>Эпостун алгачкы ядролору кыргыз урууларынын Жети-Суу жана Тянь-Шань аймактарына көчүп келиши менен байланыштуу пайда болгон. Бул мезгилде кыргыз эли эң күчтүү учурун башынан өткөргөн.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>⚔️ XI-XV кылымдар</h3>
+                    <p>Эпос негизги өзөгү менен калыптанып, башка элдер менен болгон карым-катнашта кеңейген. Моңгол баскынчылыгы, Калмак басып алуусу — баары эпосто чагылдырылган.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>📖 XVIII-XIX кылымдар</h3>
+                    <p>Улуу манасчылардын доору: Тыныбек, Келдибек, Балыкооз, Найманбай. Бул мезгилде эпос жазуу жүзүндөгү чыгармалардан ашып, толук дастанга айланган.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>📚 XIX-XX кылымдар</h3>
+                    <p>Сагымбай Орозбаков, Саякбай Каралаев, Тоголок Молдо сыяктуу улуу манасчылар эпосту жаздырып калтырышкан. Илимий изилдөөлөр башталган.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Баатырлар секциясы -->
+    <section class="heroes-section" id="heroes">
+        <div class="section-header">
+            <span class="section-badge" style="background: var(--secondary-color); color: var(--primary-color);">Легендарлуу баатырлар</span>
+            <h2 class="section-title">Манастын нөкөрлөрү</h2>
+            <p class="section-subtitle">Эпостун улуу баатырлары менен таанышыңыз — коркпогон жоокерлер, данышман кеңешчилер жана ишениктүү достор</p>
+        </div>
+        <div class="heroes-grid">
+            <!-- Манас -->
+            <div class="hero-card">
+                <div class="hero-card-image">
+                    <span class="hero-symbol">👑</span>
+                </div>
+                <div class="hero-card-content">
+                    <h3>Манас</h3>
+                    <p class="hero-role">Башкы баатыр</p>
+                    <p>Улуу баатыр, кыргыз урууларын бириктирген жана элин коргогон. Кереметтүү күчкө жана эрдикке ээ.</p>
+                    <a href="pages/manas.html" class="hero-link">Кененирээк →</a>
+                </div>
+            </div>
+            
+            <!-- Бакай -->
+            <div class="hero-card">
+                <div class="hero-card-image">
+                    <span class="hero-symbol">🧙</span>
+                </div>
+                <div class="hero-card-content">
+                    <h3>Бакай</h3>
+                    <p class="hero-role">Данышман кеңешчи</p>
+                    <p>Манастын жакын досу жана данышман кеңешчиси. Келечекти көрүү жөндөмүнө ээ жана туура чечимдерди кабыл алууга жардам берет.</p>
+                    <a href="pages/bakai.html" class="hero-link">Кененирээк →</a>
+                </div>
+            </div>
+            
+            <!-- Алмамбет -->
+            <div class="hero-card">
+                <div class="hero-card-image">
+                    <span class="hero-symbol">🗡️</span>
+                </div>
+                <div class="hero-card-content">
+                    <h3>Алмамбет</h3>
+                    <p class="hero-role">Эр жүрөк жоокер</p>
+                    <p>Мурдагы кытай баатыры, Манастын ишениктүү нөкөрүнө айланган. Кайталангыс эрдиги жана согуштук чеберчилиги менен айырмаланат.</p>
+                    <a href="pages/almambet.html" class="hero-link">Кененирээк →</a>
+                </div>
+            </div>
+            
+            <!-- Чубак -->
+            <div class="hero-card">
+                <div class="hero-card-image">
+                    <span class="hero-symbol">🛡️</span>
+                </div>
+                <div class="hero-card-content">
+                    <h3>Чубак</h3>
+                    <p class="hero-role">Ишениктүү достор</p>
+                    <p>Кошойдун уулу, эр жүрөк жана берилген жоокер. Досторуна ар дайым жардамга даяр жана мекенди коргошот.</p>
+                    <a href="pages/chubak.html" class="hero-link">Кененирээк →</a>
+                </div>
+            </div>
+            
+            <!-- Сыргак -->
+            <div class="hero-card">
+                <div class="hero-card-image">
+                    <span class="hero-symbol">🏇</span>
+                </div>
+                <div class="hero-card-content">
+                    <h3>Сыргак</h3>
+                    <p class="hero-role">Эр жүрөк жигит</p>
+                    <p>Жаш жана эр жүрөк жоокер, тездиги жана шамдагайлыгы менен айырмаланат. Манастын эң жакын досторунун бири.</p>
+                    <a href="pages/syrgak.html" class="hero-link">Кененирээк →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тез шилтемелер -->
+    <section class="quick-links">
+        <div class="quick-links-container">
+            <div class="section-header" style="color: white;">
+                <span class="section-badge" style="background: rgba(255,255,255,0.2);">Изилдөө</span>
+                <h2 class="section-title" style="color: white;">Көбүрөөк билиңиз</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Манас эпосунун дүйнөсүн тереңирээк изилдеңиз</p>
+            </div>
+            
+            <div class="links-grid">
+                <a href="pages/episodes.html" class="link-card">
+                    <div class="link-card-icon">📖</div>
+                    <h3>Белгилүү эпизоддор</h3>
+                    <p>Эпостун эң кызыктуу жана маанилүү бөлүктөрү</p>
+                </a>
+                <a href="pages/women.html" class="link-card">
+                    <div class="link-card-icon">👸</div>
+                    <h3>Каарман кыздар</h3>
+                    <p>Каныкей, Чачыкей жана башкалар</p>
+                </a>
+                <a href="pages/manaschi.html" class="link-card">
+                    <div class="link-card-icon">🎤</div>
+                    <h3>Манасчылар</h3>
+                    <p>Эпосту айтуучу улуу өнөрпоздор</p>
+                </a>
+                <a href="pages/variants.html" class="link-card">
+                    <div class="link-card-icon">📚</div>
+                    <h3>Варианттар</h3>
+                    <p>Эпостун ар түрдүү версиялары</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" data-target="500000">500 000+</div>
+                <div class="stat-label">Сап эпосто</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Жыл тарых</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">35</div>
+                <div class="stat-label">Вариант</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Рух күчү</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA секциясы -->
+    <section class="quiz-section">
+        <div class="quiz-container">
+            <div class="section-header">
+                <span class="section-badge">Билимиңизди текшериңиз</span>
+                <h2 class="section-title">Манас эпосу боюнча викторина</h2>
+                <p class="section-subtitle">Кыргыз элинин улуу эпосун канчалык жакшы билериңизди текшериңиз</p>
+            </div>
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="pages/quiz.html" class="btn btn-primary">Викторинаны баштоо</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>МАНАС</h3>
+                <p>Кыргыз элинин улуу эпосу — көптөгөн муундардын жашоо-тиричилигинин, тарыхынын жана даанышмандыгынын энциклопедиясы. Бул сайт Кыргызстандын маданий мурапын сактоо жана пропагандалоо максатында түзүлгөн.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Баатырлар</h4>
+                <ul>
+                    <li><a href="pages/manas.html">Манас</a></li>
+                    <li><a href="pages/bakai.html">Бакай</a></li>
+                    <li><a href="pages/almambet.html">Алмамбет</a></li>
+                    <li><a href="pages/chubak.html">Чубак</a></li>
+                    <li><a href="pages/syrgak.html">Сыргак</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Башкы</a></li>
+                    <li><a href="pages/episodes.html">Эпизод</a></li>
+                    <li><a href="pages/women.html">Кыздар</a></li>
+                    <li><a href="pages/manaschi.html">Манасчылар</a></li>
+                    <li><a href="pages/variants.html">Вариантар</a></li>
+                    <li><a href="meaning.html">Тарыхый мааниси</a></li>
+                    <li><a href="pages/quiz.html">Викторина</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Манас эпосу. Кыргыз маданиятына сүйүү менен түзүлдү 🇰🇬</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
